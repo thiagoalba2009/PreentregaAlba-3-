@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>COMPUTACION</title>
+    <!--boostrap-->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <!--css-->
+    <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <img src="../assets/img/Image 9 nov 2025, 05_32_54 p.m..png" width="75pxpx" alt="logo">
+            <h1>COMPUWORLD</h1>
+        </div>
+            <nav>
+                <ul>
+                    <li>
+                        <a href="../index.html">PRINCIPAL</a>
+                    </li>
+                    <li>
+                        <a href="placamadre.html">PLACA MADRE</a>
+                    </li>
+                    <li>
+                        <a href="placadevideo.html">PLACA DE VIDEO</a>
+                    </li>
+                    <li>
+                        <a href="procesador.html">PROCESADOR</a>
+                    </li>
+                    <li>
+                        <a href="ram.html">RAM</a>
+                    </li>
+                </ul>
+            </nav>
+    </header>
+    <main>
+        <h2>QUE ES UN PROCESADOR</h2>
+        <div class="seccion">
+            <div class="contenedor">
+                <p>Un procesador (también llamado CPU)es el chip electrónico dentro de una computadora, teléfono o dispositivo que ejecuta instrucciones y controla la operación del sistema. Es el “cerebro” lógico: interpreta programas (software) y realiza operaciones aritméticas, lógicas, de control y de entrada/salida necesarias para que todo funcione.Se lo llama el “cerebro” del sistema, porque es el encargado de recibir, interpretar y ejecutar todas las instrucciones que le dan los programas (software).Sin el procesador, la computadora no podría hacer absolutamente nada: ni prenderse, ni mostrar imágenes, ni ejecutar aplicaciones, ni recibir órdenes del teclado o el mouse.</p>
+                <p>El procesador trabaja siguiendo un ciclo muy rápido:</p>
+                <ol>
+                    <li>Recibe una instrucción desde la memoria (por ejemplo: sumar, comparar, mover datos).</li>
+                    <li>La interpreta (descubre qué debe hacer).</li>
+                    <li>La ejecuta usando sus circuitos internos.</li>
+                    <li>Guarda el resultado o lo envía a otro componente.</li>
+                </ol>
+            </div>
+            <div class="grilla2">
+                <img src="../assets/img/icono-procesador-neon-rojo-alto-impacto-fondo-oscuro_462839-2390.avif" width="500px" alt="">
+            </div>
+        </div>
+        <div>
+            <h2>FUNCION BASICA</h2>
+            <ul>
+                <li>La función del procesador es recibir instrucciones, interpretarlas, procesarlas (haciendo cálculos o decisiones lógicas) y coordinar todo el funcionamiento de la computadora.En otras palabras, es el centro de control y cálculo del sistema.Sin él, ningún programa, juego o sistema operativo podría ejecutarse.</li>
+                <li>Controlar los demás componentes.El procesador dirige y coordina a los demás elementos del sistema:Le pide datos a la memoria RAM.Envía instrucciones a la placa de video (GPU).Controla la comunicación con los discos duros, teclado, mouse, red, sonido, etc.Actúa como un director de orquesta, asegurándose de que todo ocurra en el momento correcto.</li>
+                <li>Es el encargado de todas las operaciones matemáticas y lógicas: <u>Sumas, restas, multiplicaciones, divisiones</u>. <u>Comparaciones</u>: mayor, menor, igual. <u>Decisiones</u>: “si esto es verdadero, hacé tal cosa; si no, otra”. Estas operaciones permiten que los programas funcionen, los juegos procesen física y gráficos, los navegadores abran páginas, etc.</li>
+                <li>Los procesadores modernos tienen múltiples núcleos (cores).Cada núcleo puede ejecutar tareas simultáneamente, lo que permite multitarea: tener abierto un navegador, una canción, un video y un juego al mismo tiempo.Algunos incluso usan tecnologías de hilos (threads) para aprovechar aún más su capacidad de procesamiento.</li>
+            </ul>
+            <h2>COMPONENTES BASICOS</h2>
+            <ul>
+                <li><u>Unidad Aritmético-Lógica (ALU)</u>:realiza operaciones aritméticas (suma, resta, multiplicación parcial) y lógicas (AND, OR, XOR, comparaciones).</li>
+                <li><u>Unidad de Control</u>:coordina las etapas (fetch, decode, execute...), controla la secuencia de instrucciones y señales hacia otras partes del sistema.</li>
+                <li><u>registro</u>:pequeñas celdas de almacenamiento muy rápidas dentro del chip para datos temporales (ej.: contador de programa, registros generales).</li>
+                <li><u>Cache (L1, L2, L3)</u>:memorias rápidas dentro o cerca del chip que reducen la latencia de acceder a la RAM.</li>
+                <li><u>Decodificador de instrucciones</u>:traduce las instrucciones del programa (según la ISA) a micro-operaciones que la CPU puede ejecutar.</li>
+                <li><u>pipeline</u>:división del trabajo en etapas (fetch, decode, execute, memory, writeback) para que varias instrucciones estén “en vuelo” al mismo tiempo.</li>
+                <li><u>Unidad de punto flotante (FPU)</u>:realiza operaciones con números reales (decimales) con alto rendimiento.</li>
+                <li><u>Controladores de memoria / buses</u>:manejan el flujo de datos entre CPU, RAM, y otros periféricos.</li>
+                <li><u>Núcleos (cores)</u>:hoy los procesadores incluyen múltiples núcleos independientes que permiten ejecutar varias tareas simultáneamente.</li>
+                <li><u>Hyper-threading / SMT</u>:técnica para que cada núcleo ejecute múltiples hilos (threads) lógicos simultáneamente, mejorando el aprovechamiento del hardware.</li>
+            </ul>
+        </div>
+        <h2>PIPELINE, PARALELISMO E INGENERIA PARA RENDIMIENTO</h2>
+        <div class="seccion">
+            <div class="contenedor">
+            <ul>
+                <li><u>Pipelining</u>:permite solapar etapas de ejecución (como una línea de montaje). Aumenta throughput pero hace sensibles a saltos/ramificaciones.</li>
+                <li><u>Ejecución fuera de orden (Out-of-order execution)</u>:el procesador reordena micro-operaciones para usar recursos libremente y evitar esperas.</li>
+                <li><u>Predicción de saltos (branch prediction)</u>:intenta adivinar la dirección de ramificaciones (if/loops) para mantener el pipeline ocupado; errores causan “penalizaciones” (flush).</li>
+                <li><u>Vectorización / SIMD</u>:instrucciones que operan sobre vectores (varios datos) en una sola instrucción (ej.: AVX en x86), útil en multimedia y cálculo científico.</li>
+                <li><u>Paralelismo a nivel de núcleo</u>:múltiples núcleos para paralelizar tareas; útil para multitarea o aplicaciones multi-hilo.</li>
+            </ul>
+            </div>
+            <div class="grilla">
+                <div class="caja1">
+                    <img src="../assets/img/procesador-cpu-caracteristicas-funciones-categorias_q6xdj8.webp" alt="">
+                </div>
+                <div class="caja2">
+                    <img src="../assets/img/procesadores-amd-ryzen-caracteristicas-series.jpg" alt="">
+                </div>
+                <div class="caja3">
+                    <img src="../assets/img/png-transparent-socket-am4-multi-core-processor-central-processing-unit-amd-ryzen-5-2600-processor-with-wraith-stealth-cooler-yd2600bbafbox-ryzen-electronics-orange-central-processing-unit-thumbnail.png" alt="">
+                </div>
+                <div class="caja4">
+                    <img src="../assets/img/png-clipart-amd-fx-8350-black-edition-central-processing-unit-multi-core-processor-socket-am3-others-electronics-display-advertising.png"alt="">
+                </div>
+            </div>
+        </div>
+    </main>
+        <hr>
+        <section>
+        <div class="container">
+            <div class="row justify-content-center text-center">
+                <div class="col-12 col-md-6 col-lg-8">
+                    <div class="justify-content-center gap-3" >
+                        <div class="cajaroja">
+                            <p class="text-center">En CompuWorld entendemos que el procesador es el núcleo fundamental de cualquier computadora, responsable de interpretar y ejecutar todas las instrucciones que permiten que el sistema funcione. A lo largo de esta página repasamos qué es un procesador, cómo está estructurado y qué elementos lo componen, desde los núcleos y los hilos hasta la memoria caché y las frecuencias de reloj. También vimos cómo estas características influyen directamente en el rendimiento, la velocidad y la eficiencia del equipo.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <footer class="bg-black text-white py-4 mt-5">
+        <div class="conteiner-fluid">
+            <div class="container text-center">
+                <h2>TENES UNA DUDA? CONTACTAME</h2>
+                <p>GMAIL:<a target="_blank" href="https://mail.google.com/mail/u/0/?tab=rm&ogbl#inbox?compose=GTvVlcRzCpSgvVjJGcWlsXjCZXmgtDcFNvKjFgdNdntGttTZQtmBcLXdrhDGSPqrghWRznPqFppDw">thiagoambi1234@gmail.com</a></p>
+            </div>
+        </div>
+    </footer>
+    <!--boostrap-->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>

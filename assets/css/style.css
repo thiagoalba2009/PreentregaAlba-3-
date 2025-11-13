@@ -1,0 +1,270 @@
+body{
+    background-color: rgb(49, 49, 49);
+    margin: 0;
+    padding: 0;
+    color: rgb(207, 205, 196);
+    font-size: 20px;
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    background-color: black;
+    padding: 10px 30px;
+}
+.logo{
+    display: flex;
+    gap: 10px;
+}
+.logo h1{
+    color:rgb(204, 20, 20) ;
+    margin-top: 15px;
+    font-family: "Bebas Neue", sans-serif;
+    font-weight: 800;
+}
+header nav{
+    display: flex;
+    align-items: center;
+}
+header nav ul{
+    display: flex;
+    gap: 10px;
+    list-style: none;
+}
+
+/* links de navegacion  */
+
+
+header nav ul a{
+    color: rgb(95, 13, 13);
+    font-family: "Bebas Neue", sans-serif;
+    font-weight: 800;
+    text-decoration: none;
+}
+main h2{
+    color:rgb(122, 30, 30) ;
+    font-family: "Bebas Neue", sans-serif;
+    padding: 10px;
+    margin: 30px;
+    margin-top: 10px;
+    font-weight: 800;
+    font-size: 40px;
+}
+.seccion{
+    display: grid;
+    grid-template-columns: 1fr 1fr; 
+    grid-template-areas: 
+    "contenedor grilla";    
+    gap: 30px;
+    padding: 40px;
+    }
+.contenedor{
+    max-width: 700px;
+    margin: 0 auto;  
+    margin-left: 0;
+    padding: 20px;
+    grid-area:contenedor ;   
+}
+.seccionn{
+    display: flex;
+    flex-direction: row;
+}
+.contenedor p{
+    font-size: 20px;
+}
+.grilla{
+    display: grid;
+    grid-area: grilla;
+    grid-template-columns:repeat(3,1fr);
+    grid-template-rows:repeat 200px 200px;
+    grid-template-areas: 
+    "imagen1 imagen1 imagen1"
+    "imagen2 imagen3 imagen4";
+}
+
+/* es como las grillas del contenedor y grilla 1 pero en este solo es para una sola imagen */
+.contenedor2{
+    max-width: 700px;
+    margin: 0 auto;  
+    margin-left: 0;
+    padding: 20px;
+    grid-area:contenedor ;   
+}
+.grilla2{
+    display: grid;
+    justify-content: center;
+    grid-area: grilla;
+    margin-right: 0;
+}
+
+/* galeria de imagenes */
+
+.caja1{
+    grid-area: imagen1;
+}
+.caja2{
+    grid-area: imagen2;
+}
+.caja3{
+    grid-area: imagen3;
+}
+.caja4{
+    grid-area: imagen4;
+}
+.grilla img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* sirve para ajustar la imagen y que entre */
+}
+
+/* contenido de que se habla en las secciones */
+
+.seccion2{
+    display: flex;
+    align-items: center;
+}
+.seccion2 img{
+    display: flex;
+    align-items: center;
+    width: 700px;
+    padding: 30px;
+    height: 800px;
+}
+.contenedor2{
+    display: flex;
+    align-items: flex-start;
+    max-width: 600px;
+    margin: 0 auto;  
+    margin-right: 5px;
+    padding: 20px;
+    font-size: 20px;
+}
+.cajaroja{
+    border: 3px solid red;  /* borde rojo */
+    padding: 20px;         
+    border-radius: 10px;    /* bordes redondeados  */
+    background-color: rgb(49, 49, 49); /* fondo */
+}
+
+/* diseño responsivo para movil*/
+
+
+@media (max-width: 480px){
+header {
+    display: flex;
+    flex-direction: column;
+    padding: 10px 10px;
+}
+.logo img {
+    width: 50px; 
+    height: auto;
+}
+.logo {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 10px;
+}
+.logo h1 {
+    font-size: 28px;
+}
+header nav ul {
+    display: flex;
+    flex-direction: column; 
+    align-items: center;
+    padding: 0;
+    gap: 5px;
+}
+header nav ul a {
+    font-size: 16px; 
+}
+main h2 {
+    font-size: 30px;
+    margin: 15px 10px;
+    text-align: center;
+}
+.seccion {
+    display: grid;
+    grid-template-columns: 1fr; 
+    grid-template-areas: 
+    "contenedor"
+    "grilla";    
+    gap: 20px;
+    padding: 10px;
+}
+.seccionn {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.seccion2 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+.contenedor{
+    max-width: 100%;
+    margin: 0; 
+    padding: 10px;
+    }
+.contenedor2 {
+    max-width: 100%;
+    margin: 0; 
+    padding: 10px;
+}
+.contenedor p{
+    font-size: 16px;
+    text-align: justify;
+}
+.contenedor2 p{
+    font-size: 16px;
+    text-align: justify;
+}
+.grilla {
+    display: grid;
+    grid-template-columns: 1fr; 
+    grid-template-rows: auto;
+    grid-template-areas: 
+    "imagen1"
+    "imagen2"
+    "imagen3"
+    "imagen4";
+    gap: 5px;
+}
+.grilla img {
+    height: auto;
+    width: 100%; 
+}
+.grilla2 {
+    width: 100%;
+    margin: 0;
+}
+    .grilla2 img {
+    width: 100%;
+    max-width: 350px;
+    height: auto;
+}
+.seccion2 img {
+    width: 90%;
+    max-width: 350px;
+    height: auto;
+    padding: 15px 0;
+}
+.seccionn div img {
+    width: 100%;
+    max-width: 350px;
+    height: auto;
+    padding: 10px;
+}
+.cajaroja {
+    padding: 15px;
+}
+.cajaroja p {
+    font-size: 16px;
+}
+footer h2 {
+    font-size: 24px;
+}
+footer p {
+    font-size: 14px;
+}
+}

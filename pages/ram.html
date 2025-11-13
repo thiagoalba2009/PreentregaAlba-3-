@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>COMPUTACION</title>
+    <!--boostrap-->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <!--css-->
+    <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <img src="../assets/img/Image 9 nov 2025, 05_32_54 p.m..png" width="75pxpx" alt="logo">
+            <h1>COMPUWORLD</h1>
+        </div>
+            <nav>
+                <ul>
+                    <li>
+                        <a href="../index.html">PRINCIPAL</a>
+                    </li>
+                    <li>
+                        <a href="placamadre.html">PLACA MADRE</a>
+                    </li>
+                    <li>
+                        <a href="placadevideo.html">PLACA DE VIDEO</a>
+                    </li>
+                    <li>
+                        <a href="procesador.html">PROCESADOR</a>
+                    </li>
+                    <li>
+                        <a href="ram.html">RAM</a>
+                    </li>
+                </ul>
+            </nav>
+    </header>
+    <main>
+        <h2>QUE ES UNA RAM</h2>
+        <div class="seccion">
+            <div class="contenedor2">
+                <p>RAM (Random Access Memory — memoria de acceso aleatorio) es la memoria volátil de trabajo de un ordenador o dispositivo: allí se almacenan temporalmente los datos y programas que la CPU necesita de forma rápida mientras el sistema está encendido. Cuando apagas el equipo, la RAM pierde su contenido (a diferencia de un disco o SSD).Provee acceso rápido y aleatorio a datos y código que la CPU está ejecutando o a los que necesita acceder frecuentemente. Es volátil: se borra al cortar la energía.Cualquier ubicación se puede leer/escribir en un tiempo (aprox.) constante, a diferencia de una cinta o disco secuencial.La capacidad y velocidad de la RAM son cruciales para el rendimiento. Por ejemplo, más RAM y mayor velocidad pueden mejorar el rendimiento en juegos y al ejecutar múltiples programas a la vez.Guarda la información que los programas y aplicaciones necesitan en el momento, actuando como un espacio de trabajo rápido para el procesador.</p>
+            </div>
+            <div class="grilla2">
+                <img src="../assets/img/detalles-minuciosos-de-las-ranuras-ram-una-pc-motherboards-exploración-macrofotografía-componentes-rojos-y-negros-esta-captura-375891204.webp" width="550px"  alt="">
+            </div>
+            </div>
+            <div>
+                <h2>QUE ES UNA RAM?</h2>
+                <ul>
+                    <li>RAM (Random Access Memory — memoria de acceso aleatorio) es la memoria volátil de trabajo de un ordenador o dispositivo: allí se almacenan temporalmente los datos y programas que la CPU necesita de forma rápida mientras el sistema está encendido. Cuando apagas el equipo, la RAM pierde su contenido (a diferencia de un disco o SSD).</li>
+                    <li>Provee acceso rápido y aleatorio a datos y código que la CPU está ejecutando o a los que necesita acceder frecuentemente. Es volátil: se borra al cortar la energía.Cualquier ubicación se puede leer/escribir en un tiempo (aprox.) constante, a diferencia de una cinta o disco secuencial.</li>
+                    <li>La capacidad y velocidad de la RAM son cruciales para el rendimiento. Por ejemplo, más RAM y mayor velocidad pueden mejorar el rendimiento en juegos y al ejecutar múltiples programas a la vez.</li>
+                    <li>Guarda la información que los programas y aplicaciones necesitan en el momento, actuando como un espacio de trabajo rápido para el procesador. </li>
+                </ul>
+                <h2>JERARQUIA DE MEMORIA (DONDE ESTA LA RAM)</h2>
+                <ul>
+                    <li><u>Registros CPU</u></li>
+                    <li><u>Cachés (L1, L2, L3)</u></li>
+                    <li><u>RAM (DRAM)</u>:más lenta que caché pero mucho más grande</li>
+                    <li><u>Almacenamiento (SSD/HDD)</u>:no volátil, mucho más lento</li>
+                    <li><u>Memoria virtual / swap</u>:cuando la RAM se llena, el sistema OS mueve páginas a disco (muy lento comparado con RAM)</li>
+                </ul>
+                <div>
+                <h2>COMPONENTES FISICOS Y MODULOS</h2>
+                <ul>
+                    <li><u>Chips de memoria</u>: pequeñas celdas que almacenan bits; en la práctica son matrices de transistores/capacitores (DRAM) o flip-flops (SRAM).</li>
+                    <li><u>Módulos</u>:se venden como DIMM (PC de escritorio) y SO-DIMM (portátiles). Cada módulo normalmente expone un bus de 64 bits (8 bytes) para sistemas no ECC; servidores usan módulos de 72 bits (64 bits + 8 bits de paridad/ECC).</li>
+                    <li><u>Pines/Contactos</u>:el número varía (DDR3 DIMM 240-pin; DDR4 DIMM 288-pin; SO-DIMM menos pines).</li>
+                    <li><u>PCB, chips y disipador</u>:módulos pueden incluir disipadores o etiquetas XMP.</li>
+                </ul>
+                </div>
+                <div>
+                    <h2>TIPOS DE RAM:SRAM VS DRAM VS VARIANTES MODERNAS</h2>
+                    <ul>
+                        <li><u>SRAM (Static RAM)</u>:muy rápida, no necesita refresco, usada en cachés (L1/L2/L3). Costosa y ocupa mucho</li>
+                        <li><u>DRAM (Dynamic RAM)</u>:más lenta que SRAM pero mucho más densa y barata; usada como RAM principal. Requiere refrescos periódicos (cada cierto tiempo hay que reescribir las celdas).</li>
+                        <li><u>DRAM modernas</u>:variantes DDR — DDR, DDR2, DDR3, DDR4, DDR5. Cada generación mejora velocidad, eficiencia y características (prefetch, bank groups, menor voltaje típico).</li>
+                        <li><u>LPDDR</u>:versiones de baja potencia para móviles/laptops (LPDDR4, LPDDR5).</li>
+                        <li><u>ECC (Error-Correcting Code)</u>:DRAM con bits extra para detectar/corregir errores; usado en servidores y estaciones de trabajo críticas.</li>
+                        <li><u>Registered/Buffered vs Unbuffered</u>:registrados/DIMM registrados agregan un buffer entre módulo y controlador para mayor estabilidad en configuraciones con muchos módulos (servidores).</li>
+                    </ul>
+                </div>
+            </div>
+    </main>
+        <hr>
+        <section>
+        <div class="container">
+            <div class="row justify-content-center text-center">
+                <div class="col-12 col-md-6 col-lg-8">
+                    <div class="justify-content-center gap-3" >
+                        <div class="cajaroja">
+                            <p class="text-center">En CompuWorld entendemos que la memoria RAM cumple un papel fundamental en el rendimiento general de una computadora. A lo largo de esta página conocimos qué es, cómo funciona y por qué influye tanto en la velocidad del sistema. La RAM actúa como el espacio de trabajo temporal donde el procesador guarda los datos que necesita acceder rápidamente, permitiendo ejecutar programas, juegos o tareas múltiples sin demoras. También aprendimos que su capacidad, tipo y frecuencia determinan cuán fluido puede ser el rendimiento del equipo. En definitiva, la memoria RAM es uno de los pilares más importantes del hardware moderno, garantizando que la computadora trabaje con eficiencia, estabilidad y rapidez. </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <footer class="bg-black text-white py-4 mt-5">
+        <div class="conteiner-fluid">
+            <div class="container text-center">
+                <h2>TENES UNA DUDA? CONTACTAME</h2>
+                <p>GMAIL:<a target="_blank" href="https://mail.google.com/mail/u/0/?tab=rm&ogbl#inbox?compose=GTvVlcRzCpSgvVjJGcWlsXjCZXmgtDcFNvKjFgdNdntGttTZQtmBcLXdrhDGSPqrghWRznPqFppDw">thiagoambi1234@gmail.com</a></p>
+            </div>
+        </div>
+    </footer>
+    <!--boostrap-->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>

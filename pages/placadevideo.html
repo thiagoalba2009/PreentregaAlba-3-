@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>COMPUTACION</title>
+    <!--boostrap-->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <!--css-->
+    <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <img src="../assets/img/Image 9 nov 2025, 05_32_54 p.m..png" width="75pxpx" alt="logo">
+            <h1>COMPUWORLD</h1>
+        </div>
+            <nav>
+                <ul>
+                    <li>
+                        <a href="../index.html">PRINCIPAL</a>
+                    </li>
+                    <li>
+                        <a href="placamadre.html">PLACA MADRE</a>
+                    </li>
+                    <li>
+                        <a href="placadevideo.html">PLACA DE VIDEO</a>
+                    </li>
+                    <li>
+                        <a href="procesador.html">PROCESADOR</a>
+                    </li>
+                    <li>
+                        <a href="ram.html">RAM</a>
+                    </li>
+                </ul>
+            </nav>
+    </header>
+    <main>
+        <h2>QUE ES UNA PLACA DE VIDEO?</h2>
+        <div class="seccionn">
+            <div class="contenedor">
+                <p>Una placa de video, también conocida como tarjeta gráfica o GPU, es un componente de hardware de computadora que procesa datos para mostrar imágenes, videos y animaciones en la pantalla. Es responsable de tareas visuales, desde la navegación web hasta juegos de alta gama, y puede ser dedicada (un componente separado) o integrada (parte del procesador).No es solo un accesorio que “muestra gráficos”: es un procesador de propósito específico, altamente paralelo, con su propio conjunto de componentes, arquitectura, memoria, energía y lógica de control.Dentro de una computadora moderna, la GPU es el subsistema encargado de procesar, generar y transmitir la señal visual con la mayor velocidad y calidad posiblidad.La placa de video se instala en un slot PCI Express x16 de la placa madre.A través de este enlace, el CPU y la RAM del sistema envían datos (por ejemplo, geometría, texturas, shaders, comandos) que la GPU procesaráEs importante distinguir ambos conceptos:<u>GPU</u>:es el chip central, el procesador gráfico puro (el “cerebro”).<u>PLACA DE VIDEO</u>:es el conjunto físico completo que integra al GPU con su VRAM, su alimentación, refrigeración y conectores</p>
+            </div>
+            <div>
+                <img src="../assets/img/imagen_17069_400x400.jpg" alt="gtx">
+            </div>
+        </div>
+        <h2>QUE COMPONENTES TIENE?</h2>
+        <div>
+            <ul>
+                <li>GPU (Graphics Processing Unit): el chip principal —es la “unidad de procesamiento” que ejecuta los cálculos gráficos y de propósito paralelo.</li>
+                <li>VRAM (memoria de vídeo): memoria dedicada para texturas, buffers de imagen, marcos y datos intermedios. Tipos comunes: GDDR (GDDR5, GDDR6, etc.) y HBM (memoria de alta banda).</li>
+                <li>PCB y alimentación: la placa donde se montan los componentes; incluye reguladores de voltaje y conectores de alimentación (6/8 pines) para entregar corriente.</li>
+                <li>Sistema de refrigeración: disipador de aluminio/cobre, heatpipes, ventiladores (a veces refrigeración líquida) que mantienen la GPU a temperaturas seguras.</li>
+                <li>Salidas de vídeo: conectores para monitor (HDMI, DisplayPort, a veces DVI).</li>
+                <li>BIOS/firmware: controla arranque y parámetros básicos de la tarjeta.</li>
+                <li>Componentes auxiliares: VRMs (módulos reguladores), fases de energía, condensadores, chips de sonido/encoders en algunas tarjetas.</li>
+            </ul>
+        <h2>SUS USOS HANITUALES:</h2>
+        <ul>
+            <li>Gaming: render en tiempo real, alta tasa de frames, texturas y efectos.</li>
+            <li>Edición de video / 3D: renderizado, aceleración de efectos, codificación</li>
+            <li>Renderizado profesional / CAD: escenas complejas, precisión, drivers certificados.</li>
+            <li>Machine Learning / Cómputo: muchas GPUs modernas aceleran redes neuronales y cálculos masivos.</li>
+            <li>Multipantalla / productividad: soportan varios monitores y resoluciones altas.</li>
+        </ul>
+            <h2>TIPOS DE PLACAS DE VIDEO:</h2>
+            <ul>
+                <li><u>Placas de video integradas</u>:</li><p>Vienen incorporadas en los CPUs, especialmente en procesadores de Intel (como Intel UHD Graphics o Intel Iris Xe) y algunos de AMD (APU con Radeon Vega).Usan parte de la memoria RAM del sistema para funcionar, por lo que no tienen memoria propia dedicada.Su rendimiento es limitado, adecuado solo para tareas básicas como seria navegar por internet, ver videos, trabajar en ofimática o edición ligera de fotos. No son recomendadas para videojuegos exigentes ni para diseño 3D pesado.</p>
+                <li><u>Placas de video dedicadas (GPU discreta)</u>:</li><p>Son componentes independientes, con su propio procesador gráfico y memoria (VRAM).Se conectan al sistema mediante una ranura PCI Express en la placa madre.Tienen su propio sistema de refrigeración, memoria y alimentación.No consumen la memoria RAM del sistema, ya que poseen VRAM dedicada (por ejemplo, 4GB, 8GB, 12GB o más).Ofrecen rendimiento muy superior al de las integradas.Sus usos como son videojuegos exigentes, diseño gráfico, edición de video, modelado 3D, inteligencia artificial, etc, un ejemplo de estas placas son las: NVIDIA GeForce RTX 4060, RTX 4090,AMD Radeon RX 7800 XT,Intel Arc A770</p>
+                <li><u>Placas de video profesionales (Workstation GPU)</u>:</li><p>Optimizadas para software profesional como AutoCAD, Blender, Maya, SolidWorks o programas de simulación científica.Ofrecen mayor precisión y estabilidad gráfica en aplicaciones técnicas.Cuentan con drivers certificados para garantizar compatibilidad con software profesional.Más caras que las dedicadas comunes.Sus usos comunes son diseño industrial, arquitectura, animación 3D, simulación física, ingeniería o investigación científica. Un ejemplo de estas placas son la NVIDIA Quadro RTX / NVIDIA RTX A6000, AMD Radeon Pro W7900</p>
+            </ul>
+            <h2>METRICA Y ESPEFICACIONES IMPORTANTES:</h2>
+            <ul>
+                <li>VRAM (GB): indica cuánto datos (texturas, resoluciones altas) puede manejar sin “swap”.</li>
+                <li>Ancho de banda de memoria: cuánta información puede leer/escribir la GPU por segundo —crítico para texturas y altas resoluciones.</li>
+                <li>Frecuencia del GPU (MHz/GHz): velocidad a la que operan sus unidades; no lo es todo pero ayuda al rendimiento.</li>
+                <li>Cores / shaders: cantidad de unidades de procesamiento paralelo (varía según arquitectura).</li>
+                <li>TDP (watts): consumo/potencia térmica —influye en fuente de poder y refrigeración.</li>
+                <li>Rendimiento en TFLOPS: medida teórica de operaciones por segundo (útil para comparación, no siempre predictiva del rendimiento real en juegos).</li>
+                <li>Soporte API: DirectX, Vulkan, OpenGL, Metal —importante para compatibilidad y nuevas funciones (ray tracing, etc.).</li>
+            </ul>
+        </div>
+    </main>
+    <hr>
+        <section>
+        <div class="container">
+            <div class="row justify-content-center text-center">
+                <div class="col-12 col-md-6 col-lg-8">
+                    <div class="justify-content-center gap-3" >
+                        <div class="cajaroja">
+                            <p class="text-center">En CompuWorld entendemos la importancia de las placas de video dentro del rendimiento de una computadora moderna. A lo largo de esta página exploramos qué son, para qué sirven y cómo influyen en la experiencia del usuario, ya sea en videojuegos, edición de video, diseño 3D o tareas que requieren un procesamiento gráfico avanzado. También vimos los distintos tipos de placas de video y cómo cada una ofrece prestaciones diferentes según las necesidades y el presupuesto. Conocer sus características, funciones y capacidades es esencial para elegir correctamente y asegurar un desempeño óptimo del equipo. Desde CompuWorld, nuestro objetivo es brindarte la información necesaria para que puedas tomar decisiones informadas y aprovechar al máximo la potencia gráfica de tu Pc </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <footer class="bg-black text-white py-4 mt-5">
+        <div class="conteiner-fluid">
+            <div class="container text-center">
+                <h2>TENES UNA DUDA? CONTACTAME</h2>
+                <p>GMAIL:<a target="_blank" href="https://mail.google.com/mail/u/0/?tab=rm&ogbl#inbox?compose=GTvVlcRzCpSgvVjJGcWlsXjCZXmgtDcFNvKjFgdNdntGttTZQtmBcLXdrhDGSPqrghWRznPqFppDw">thiagoambi1234@gmail.com</a></p>
+            </div>
+        </div>
+    </footer>
+    <!--boostrap-->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>
